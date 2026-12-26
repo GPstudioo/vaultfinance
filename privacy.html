@@ -212,8 +212,3 @@
   </script>
 </body>
 </html>
-'@
-$out = Join-Path (Get-Location).Path "privacy.html"
-[System.IO.File]::WriteAllText($out, $html, $utf8)
-Write-Host "Creato: $out"
-Start-Process $out
